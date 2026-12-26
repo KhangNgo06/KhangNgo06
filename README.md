@@ -1,6 +1,7 @@
 # Xin chào, mình là Ngô Phạm Đình Khang 👋
 
 🎓 Sinh viên năm 3 chuyên ngành **Công nghệ thông tin** tại **Trường Đại học Giao thông Vận tải TP.HCM (UTH)**. 
+
 🌐 Đang tập trung tìm hiểu và định hướng phát triển theo mảng **Mạng máy tính (Computer Networking)** và **Quản trị hệ thống (System Administration)**.
 
 ---
