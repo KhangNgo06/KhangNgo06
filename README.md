@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Xin chào, mình là Ngô Phạm Đình Khang — sinh viên năm 3 ngành Công nghệ thông tin tại Trường Đại học Giao thông Vận tải TP.HCM (UTH).<br>🔭 Hiện tại mình đang làm: Các bài lab cấu hình mạng, quản trị Windows Server/VMware và đồ án phần mềm môn học.<br>🌱 Mình đang học sâu về: Mạng máy tính (Routing, Switching, CCNA), Quản trị hệ thống và tự động hóa bằng Python.<br>👯 Mình muốn hợp tác về: Các dự án liên quan đến Mạng máy tính, Hệ thống hoặc phát triển phần mềm sinh viên.<br>💬 Bạn có thể hỏi mình về: Python, C++, C# (.NET), PostgreSQL/MySQL và bảo mật mạng cơ bản.<br>⚡ Mục tiêu: Rèn luyện nền tảng mạng vững chắc để chuẩn bị cho kỳ thực tập sắp tới.
+👋 Xin chào, mình là Ngô Phạm Đình Khang — sinh viên năm 3 ngành Công nghệ thông tin tại Trường Đại học Giao thông Vận tải TP.HCM (UTH).
 
 
 ## 🌐 Socials:
